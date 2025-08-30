@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ModernInfluence – Boutique Hotel</title>
+  <style>
+    body { margin: 0; font-family: 'Helvetica Neue', Arial, sans-serif; color: #333; }
+    header {
+      background: url('https://via.placeholder.com/1200x600.png?text=Boutique+Hotel+Hero') center/cover no-repeat;
+      color: white; text-align: center; padding: 120px 20px;
+    }
+    header h1 { font-size: 3rem; margin: 0; }
+    header p { font-size: 1.2rem; margin: 10px 0 20px; }
+    header a { background: #fff; color: #333; padding: 10px 20px; border-radius: 6px; text-decoration: none; font-weight: bold; }
+
+    nav { display: flex; justify-content: center; gap: 20px; padding: 15px; background: #fafafa; position: sticky; top: 0; }
+    nav a { text-decoration: none; color: #333; font-weight: bold; }
+    nav select { margin-left: auto; padding: 5px; }
+
+    section { padding: 60px 20px; max-width: 1000px; margin: auto; }
+    section h2 { text-align: center; margin-bottom: 30px; font-size: 2rem; }
+
+    .rooms { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    .room { border-radius: 12px; overflow: hidden; box-shadow: 0 4px 10px rgba(0,0,0,0.1); background: white; }
+    .room img { width: 100%; height: 200px; object-fit: cover; }
+    .room h3 { margin: 15px; font-size: 1.2rem; }
+    .room p { margin: 0 15px 15px; font-size: 0.95rem; }
+
+    form { display: grid; gap: 15px; max-width: 500px; margin: 20px auto; }
+    input, select, textarea { padding: 10px; border: 1px solid #ccc; border-radius: 6px; font-size: 1rem; }
+    button { padding: 12px; background: #333; color: white; border: none; border-radius: 6px; cursor: pointer; font-weight: bold; }
+    button:hover { background: #555; }
+
+    .contact { text-align: center; }
+    .contact a { display: inline-block; margin: 10px; padding: 10px 20px; background: #333; color: white; border-radius: 6px; text-decoration: none; }
+
+    footer { text-align: center; padding: 20px; background: #f4f4f4; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ModernInfluence</h1>
+    <p>Retreat & Relaxation – Boutique Hotel</p>
+    <a href="#contactos">Reservar Agora | Book Now</a>
+  </header>
+
+  <nav>
+    <a href="#sobre" data-pt="Sobre" data-en="About">Sobre | About</a>
+    <a href="#quartos" data-pt="Quartos" data-en="Rooms">Quartos | Rooms</a>
+    <a href="#experiencias" data-pt="Experiências" data-en="Experiences">Experiências | Experiences</a>
+    <a href="#contactos" data-pt="Contactos" data-en="Contact">Contactos | Contact</a>
+    <select id="lang-switch">
+      <option value="pt">PT</option>
+      <option value="en">EN</option>
+    </select>
+  </nav>
+
+  <section id="sobre">
+    <h2 data-pt="Sobre Nós" data-en="About Us">Sobre Nós | About Us</h2>
+    <p data-pt="O ModernInfluence Boutique Hotel é um refúgio urbano exclusivo. Entre jardim, rooftop e piscina, oferecemos 7 quartos elegantes, uma caravana e um loft – alguns com banheira e claraboia – para uma estadia inesquecível em conforto e estilo." data-en="ModernInfluence Boutique Hotel is an exclusive urban retreat. With a garden, rooftop, and pool, we offer 7 elegant rooms, a caravan, and a loft – some with bathtubs and skylights – for an unforgettable stay in comfort and style.">Texto</p>
+  </section>
+
+  <section id="quartos">
+    <h2 data-pt="Quartos & Suites" data-en="Rooms & Suites">Quartos & Suites | Rooms & Suites</h2>
+    <div class="rooms">
+      <div class="room">
+        <img src="https://via.placeholder.com/400x250.png?text=Quarto+Deluxe" alt="Quarto Deluxe">
+        <h3 data-pt="Quarto Deluxe" data-en="Deluxe Room">Quarto Deluxe | Deluxe Room</h3>
+        <p data-pt="Com banheira e claraboia, perfeito para relaxar sob as estrelas." data-en="With bathtub and skylight, perfect to relax under the stars."></p>
+      </div>
+      <div class="room">
+        <img src="https://via.placeholder.com/400x250.png?text=Quarto+Jardim" alt="Quarto Jardim">
+        <h3 data-pt="Quarto Jardim" data-en="Garden Room">Quarto Jardim | Garden Room</h3>
+        <p data-pt="Vista direta para o nosso jardim privado e piscina." data-en="Direct view to our private garden and pool."></p>
+      </div>
+      <div class="room">
+        <img src="https://via.placeholder.com/400x250.png?text=Quarto+Rooftop" alt="Quarto Rooftop">
+        <h3 data-pt="Quarto Rooftop" data-en="Rooftop Room">Quarto Rooftop | Rooftop Room</h3>
+        <p data-pt="Acesso exclusivo ao terraço com vistas incríveis da cidade." data-en="Exclusive access to the terrace with stunning city views."></p>
+      </div>
+      <div class="room">
+        <img src="https://via.placeholder.com/400x250.png?text=Quarto+4" alt="Quarto 4">
+        <h3 data-pt="Quarto Clássico" data-en="Classic Room">Quarto Clássico | Classic Room</h3>
+        <p data-pt="Elegância e conforto num espaço acolhedor." data-en="Elegance and comfort in a cozy space."></p>
+      </div>
+      <div class="room">
+        <img src="https://via.placeholder.com/400x250.png?text=Quarto+5" alt="Quarto 5">
+        <h3 data-pt="Quarto Superior" data-en="Superior Room">Quarto Superior | Superior Room</h3>
+        <p data-pt="Espaçoso e moderno, ideal para estadias prolongadas." data-en="Spacious and modern, ideal for longer stays."></p>
+      </div>
+      <div class="room">
+        <img src="https://via.placeholder.com/400x250.png?text=Quarto+6" alt="Quarto 6">
+        <h3 data-pt="Quarto Romântico" data-en="Romantic Room">Quarto Romântico | Romantic Room</h3>
+        <p data-pt="Ambiente íntimo e encantador para momentos especiais." data-en="Intimate and charming atmosphere for special moments."></p>
+      </div>
+      <div class="room">
+        <img src="https://via.placeholder.com/400x250.png?text=Quarto+7" alt="Quarto 7">
+        <h3 data-pt="Quarto Minimal" data-en="Minimal Room">Quarto Minimal | Minimal Room</h3>
+        <p data-pt="Design clean e funcional para quem valoriza simplicidade." data-en="Clean and functional design for those who value simplicity."></p>
+      </div>
+      <div class="room">
+        <img src="https://via.placeholder.com/400x250.png?text=Caravana" alt="Caravana">
+        <h3 data-pt="Caravana" data-en="Caravan">Caravana | Caravan</h3>
+        <p data-pt="Uma experiência única e descontraída num espaço alternativo." data-en="A unique and relaxed experience in an alternative space."></p>
+      </div>
+      <div class="room">
+        <img src="https://via.placeholder.com/400x250.png?text=Loft" alt="Loft">
+        <h3 data-pt="Loft" data-en="Loft">Loft</h3>
+        <p data-pt="Amplo e moderno, perfeito para grupos ou famílias." data-en="Spacious and modern, perfect for groups or families."></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experiencias">
+    <h2 data-pt="Experiências" data-en="Experiences">Experiências | Experiences</h2>
+    <p data-pt="Desfrute de massagens, café e chá gratuitos, áreas comuns acolhedoras, rooftop com pôr-do-sol mágico e momentos únicos na nossa caravana lounge." data-en="Enjoy massages, complimentary coffee and tea, cozy common areas, a rooftop with magical sunsets, and unique moments in our caravan lounge."></p>
+  </section>
+
+  <section id="contactos" class="contact">
+    <h2 data-pt="Contactos" data-en="Contact">Contactos | Contact</h2>
+    <p>Praça Pedro Nunes 126, Porto</p>
+    <a href="mailto:info@moderninfluence.com">info@moderninfluence.com</a>
+    <a href="https://wa.me/351912345678">WhatsApp</a>
+
+    <h3 data-pt="Formulário de Reserva" data-en="Booking Form">Formulário de Reserva | Booking Form</h3>
+    <form>
+      <input type="text" name="nome" placeholder="Nome | Name" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <input type="date" name="checkin" required>
+      <input type="date" name="checkout" required>
+      <select name="hospedes" required>
+        <option value="">Hóspedes | Guests</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4+">4+</option>
+      </select>
+      <textarea name="mensagem" rows="4" placeholder="Mensagem | Message"></textarea>
+      <button type="submit">Enviar Reserva | Send Booking</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 ModernInfluence Boutique Hotel – Todos os direitos reservados | All rights reserved</p>
+  </footer>
+
+  <script>
+    const langSwitch = document.getElementById('lang-switch');
+    langSwitch.addEventListener('change', (e) => {
+      const lang = e.target.value;
+      document.querySelectorAll('[data-pt]').forEach(el => {
+        el.textContent = el.getAttribute(`data-${lang}`);
+      });
+    });
+  </script>
+</body>
+</html>
